@@ -1,0 +1,1 @@
+window.ISLAND_RELEASE=Object.freeze({enabled:false,media:"https://denizvek.github.io/lost-island-media/lost-island/s01e01/v1/",youtube:"cvbIIvVndfI"});

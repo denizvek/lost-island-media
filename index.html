@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><title>The Navon Crew • Episode 1 (test)</title>
+<style>
+*{box-sizing:border-box}body{font:16px 'Segoe UI',Arial,sans-serif;color:#fffaf0;background:radial-gradient(ellipse at 27% 8%,#143145,#07141f 53%,#030912);min-height:100svh;margin:0;display:grid;place-items:center}
+main{width:min(96vw,1360px,149vh);margin:auto}header,footer,nav,.row,.kind,.tools{display:flex;align-items:center;gap:12px}
+header,footer{justify-content:space-between;padding:14px 4px;color:#a7bfce}header{font-weight:800;letter-spacing:2.4px;font-size:12px}header b{color:#ffdb8d}header svg{width:29px;height:29px}
+nav{gap:8px}nav i{width:10px;height:10px;border-radius:100%;background:#274457;border:1px solid #4a687b}nav i.done{background:#5ad7ca;border-color:#69e9df}nav i.now{background:#ffd481;border:2px solid #ffdd9b;box-shadow:0 0 0 4px #ffcf7333}
+button{font:inherit;cursor:pointer;border:1px solid #ffffff30;background:#112f42;color:inherit;padding:.6em 1em;border-radius:12px;font-weight:650}button:disabled{opacity:.4;cursor:default}button:not(:disabled):hover,button:focus-visible{border-color:#ffdb8d;outline:2px solid #ffdb8d;outline-offset:2px}
+#stage{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:18px;box-shadow:0 25px 55px #0006;background:#050b13;isolation:isolate;container-type:inline-size}
+#stage:fullscreen{border-radius:0;aspect-ratio:auto}video,#panel{position:absolute;inset:0;width:100%;height:100%}video{background:#000;cursor:pointer;object-fit:contain}
+#panel{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:3%;z-index:4;background:linear-gradient(180deg,#07172acc,#071523f7);transition:opacity .25s;overflow:auto}
+#panel.cover{background:linear-gradient(90deg,#041323f5,#061727a1 42%,transparent 84%),url(cover.jpg) center/cover;text-align:left;align-items:flex-start;padding:7%}
+#panel.closed{pointer-events:none;opacity:0;visibility:hidden;transition:opacity .24s,visibility 0s .24s}
+.kind{color:#7ee5d5;font-size:clamp(11px,1.34cqw,20px);letter-spacing:.16em;text-transform:uppercase;font-weight:750;justify-content:center}
+h1{font:700 9.2cqw/.94 Georgia,serif;margin:.13em 0 .18em;letter-spacing:-.055em;text-shadow:0 3px 20px #0118}h1 em{color:#ffdb8d;font-style:normal}.cover p{font-size:2cqw;margin:0 0 1.5em;color:#e1eefb}
+.gold{color:#162533;background:#ffda8b;font-size:clamp(14px,1.85cqw,29px);padding:.78em 1.5em;box-shadow:0 8px 25px #0003}
+h2{max-width:92%;font-size:clamp(17px,3.15cqw,47px);line-height:1.14;letter-spacing:-.025em;margin:.44em 0 .58em;text-wrap:balance}
+[dir=rtl]{letter-spacing:0}small{display:block;color:#c5ddec;font-size:.7em;margin-top:.3em;font-weight:500}#panel:not(.help) small[dir=rtl]{display:none}
+#answers{display:flex;width:97%;gap:1.55cqw;justify-content:center;margin:1.8cqw 0}
+.option{flex:1;max-width:45%;border-radius:1.6cqw;position:relative;background:linear-gradient(160deg,#25485eeb,#102c43ee);display:flex;border:1px solid #7499ad7a;min-height:11cqw}
+.pick{flex:1;background:transparent;border:none;font-size:clamp(12px,1.9cqw,30px);line-height:1.23;padding:2.45cqw 1.1cqw 1.75cqw;text-wrap:balance}
+.pick b,.hear{position:absolute;top:-1.42cqw;width:3.12cqw;height:3.12cqw;border-radius:50%;display:grid;place-items:center;font-size:1.52cqw}
+.pick b{left:1.4cqw;background:#ffda8b;color:#0b2034}.hear{right:1.4cqw;padding:0;color:#baf3ff;background:#173750}.hear svg,.listen svg{width:1.22em;vertical-align:middle}
+.extra{color:#ffdc93;font:700 2.5cqw Georgia;margin:0 0 .6em}
+.tools{justify-content:center;flex-wrap:wrap;font-size:clamp(11px,1.35cqw,22px);gap:.8em}.tools button{border-radius:3em;background:#0b263c}
+footer{font-size:14px;flex-wrap:wrap}footer button{font-size:13px;padding:8px 14px}#controls{position:absolute;z-index:3;bottom:0;width:100%;padding:20px 2% 10px;background:linear-gradient(transparent,#020b18e0);transition:opacity .25s;opacity:0;font-size:14px}
+#controls.show,#controls:hover,#controls:focus-within{opacity:1}
+#controls input{flex:1;min-width:30px;accent-color:#ffda8b}#controls button{background:#061629b3;font-size:13px;padding:7px 10px}#clock{font-variant-numeric:tabular-nums}#hint{margin:1em;font-size:1.7cqw}
+[hidden]{display:none!important}#panel a{color:#ffe3a7}.faded{opacity:.45}#panel p{max-width:90%}
+@media(max-width:720px){body{display:block}main{width:100%;margin-top:4vh}#stage{border-radius:0}header,footer{padding:10px 8px;font-size:11px;letter-spacing:1px}.row{gap:5px}nav{gap:4px}nav i{height:7px;width:7px}header span{display:none}footer button{font-size:11px;padding:6px}.tools{gap:.45em}#controls{font-size:10px;padding:5px}#controls button{font-size:11px}.hear,.pick b{width:20px;height:20px;font-size:12px;top:-12px}.pick{padding:12px 4px 6px}#answers{margin-top:14px}.tools button{padding:.4em .68em}}
+@media(max-width:580px) and (orientation:portrait){#stage.menu{aspect-ratio:4/5}#answers{flex-direction:column;gap:14px;width:92%}.option{max-width:100%;min-height:48px}.pick{font-size:16px;padding:10px 28px}.pick b,.hear{top:50%;transform:translateY(-50%);width:25px;height:25px}.extra{font-size:19px}h2{font-size:20px}.cover p{font-size:16px}#panel.cover{background-position:61% center}h1{font-size:15cqw}.tools{font-size:13px}#hint{font-size:14px}}
+@media(max-height:500px) and (orientation:landscape){main{margin:0 auto}header,footer{display:none}#stage{max-height:100svh}#panel{padding:1%}}
+</style>
+<main><header><div class="row"><svg viewBox="0 0 36 36" fill="none" stroke="#ffda8b"><circle cx="18" cy="18" r="14"/><path d="M18 0v7m0 22v7M0 18h7m22 0h7M25 8l-4 13L11 28l4-13Z"/><path fill="#ffda8b" d="m25 8-4 13-6-6Z"/></svg><b>THE LOST ISLAND</b><span> / EPISODE 01</span></div><nav id="dots" aria-label="Quest progress"></nav></header>
+<section id="stage" aria-label="The Lost Island">
+<div class="row" id="controls" hidden><button id="pause">Pause</button><input aria-label="Scene timeline" id="seek" type="range" min="0" max="1000" value="0"><span id="clock"></span><button id="mute">Sound</button><button id="full">⛶</button></div>
+<div id="panel" class="cover" aria-live="polite"><p dir="rtl">כדי להפעיל את ההרפתקה חלצו את התיקייה כולה ופתחו את index.html בדפדפן עם JavaScript.</p></div>
+</section>
+<footer><span id="status">English adventure</span><div class="row"><button id="back">↶ Last question</button><button id="home">Restart</button><button id="expand">⛶ Full screen</button></div></footer>
+</main><script src="release.js"></script><script src="questions.js"></script><script src="player.js"></script></html>
