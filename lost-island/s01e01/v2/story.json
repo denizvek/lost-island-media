@@ -1,0 +1,757 @@
+{
+ "colors": {
+  "Noam": "#ff7a6b",
+  "Maya": "#c59bff",
+  "Eitan": "#7fe08a",
+  "Robo": "#6fd3ff",
+  "Narrator": "#ffd678"
+ },
+ "items": [
+  {
+   "type": "video",
+   "id": "part1",
+   "video": "part1.mp4",
+   "sec": 33.67,
+   "cues": [
+    [
+     0.8,
+     3.5,
+     "Narrator",
+     "It is the last day of summer.",
+     "זה היום האחרון של הקיץ."
+    ],
+    [
+     5.31,
+     8.66,
+     "Noam",
+     "I'm Noam. And I love adventures!",
+     "אני נועם. ואני אוהב הרפתקאות!"
+    ],
+    [
+     8.96,
+     12.06,
+     "Maya",
+     "I'm Maya. I see every small thing.",
+     "אני מאיה. אני רואה כל דבר קטן."
+    ],
+    [
+     12.87,
+     16.77,
+     "Eitan",
+     "I'm Eitan. I see... ice cream!",
+     "אני איתן. אני רואה... גלידה!"
+    ],
+    [
+     21.17,
+     23.2,
+     "Noam",
+     "Look! A light in the lighthouse!",
+     "תראו! אור במגדלור!"
+    ],
+    [
+     23.24,
+     25.73,
+     "Maya",
+     "But nobody lives there!",
+     "אבל אף אחד לא גר שם!"
+    ],
+    [
+     29.47,
+     31.07,
+     "Eitan",
+     "So...",
+     "אז..."
+    ],
+    [
+     31.27,
+     32.87,
+     "Noam",
+     "Who turned it on?",
+     "מי הדליק אותו?"
+    ]
+   ],
+   "prep": {
+    "he": "נועם, מאיה ואיתן היו כל הקיץ בחוף. הערב הם רואים משהו שלא אמור להיות שם. הקשיבו: איפה האור?",
+    "say": "prep1.mp3",
+    "words": [
+     {
+      "en": "summer",
+      "he": "קיץ",
+      "pic": "word10.jpg",
+      "say": "word10.mp3"
+     },
+     {
+      "en": "adventure",
+      "he": "הרפתקה",
+      "pic": "word11.jpg",
+      "say": "word11.mp3"
+     },
+     {
+      "en": "lighthouse",
+      "he": "מגדלור",
+      "pic": "word12.jpg",
+      "say": "word12.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "choice",
+   "id": "light",
+   "en": "You choose! What should they do?",
+   "he": "אתם בוחרים! מה כדאי להם לעשות?",
+   "say": "say_light.mp3",
+   "options": [
+    {
+     "en": "Run to the lighthouse",
+     "he": "לרוץ למגדלור",
+     "say": "yes_light_0.mp3",
+     "video": "light_a.mp4",
+     "sec": 5.96,
+     "cues": [
+      [
+       0,
+       2.31,
+       "Noam",
+       "Let's go and see! Follow me!",
+       "בואו נלך לראות! אחריי!"
+      ]
+     ]
+    },
+    {
+     "en": "Look first",
+     "he": "קודם להסתכל",
+     "say": "yes_light_1.mp3",
+     "video": "light_b.mp4",
+     "sec": 9.96,
+     "cues": [
+      [
+       0,
+       2.09,
+       "Maya",
+       "Wait! Let's look first.",
+       "חכו! בואו קודם נסתכל."
+      ],
+      [
+       3.3,
+       7.35,
+       "Maya",
+       "One, two, three!",
+       "אחת, שתיים, שלוש!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "part2",
+   "video": "part2.mp4",
+   "sec": 30.83,
+   "cues": [
+    [
+     15.17,
+     16.77,
+     "Noam",
+     "The door is locked!",
+     "הדלת נעולה!"
+    ],
+    [
+     19.48,
+     21.72,
+     "Eitan",
+     "Oh no! Okay, let's go home!",
+     "אוי לא! טוב, בואו נלך הביתה!"
+    ],
+    [
+     21.88,
+     24.9,
+     "Maya",
+     "Wait! Grandpa has a secret key.",
+     "חכו! לסבא יש מפתח סודי."
+    ],
+    [
+     25.33,
+     29.68,
+     "Maya",
+     "It is under the big stone.",
+     "הוא מתחת לאבן הגדולה."
+    ]
+   ],
+   "prep": {
+    "he": "הילדים הגיעו למגדלור. איך נכנסים? הקשיבו למאיה, היא יודעת סוד.",
+    "say": "prep2.mp3",
+    "words": [
+     {
+      "en": "locked",
+      "he": "נעולה",
+      "pic": "word20.jpg",
+      "say": "word20.mp3"
+     },
+     {
+      "en": "key",
+      "he": "מפתח",
+      "pic": "word21.jpg",
+      "say": "word21.mp3"
+     },
+     {
+      "en": "stone",
+      "he": "אבן",
+      "pic": "word22.jpg",
+      "say": "word22.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "key",
+   "en": "Where is the key?",
+   "he": "איפה המפתח?",
+   "say": "say_key.mp3",
+   "options": [
+    {
+     "en": "Under the big stone",
+     "he": "מתחת לאבן הגדולה"
+    },
+    {
+     "en": "On the door",
+     "he": "על הדלת"
+    },
+    {
+     "en": "Behind the tree",
+     "he": "מאחורי העץ"
+    }
+   ],
+   "right": 0,
+   "answer": "Yes! The key is under the big stone.",
+   "yes": "yes_key.mp3"
+  },
+  {
+   "type": "video",
+   "id": "part3",
+   "video": "part3.mp4",
+   "sec": 72.92,
+   "cues": [
+    [
+     0.22,
+     3.41,
+     "Noam",
+     "One, two, three... push!",
+     "אחת, שתיים, שלוש... לדחוף!"
+    ],
+    [
+     7.73,
+     10.58,
+     "Eitan",
+     "Aaah! A monster!",
+     "אההה! מפלצת!"
+    ],
+    [
+     11.18,
+     13.15,
+     "Maya",
+     "It is a little crab, Eitan!",
+     "זה סרטן קטן, איתן!"
+    ],
+    [
+     13.32,
+     16.46,
+     "Noam",
+     "Mister Crab, can I have the key, please?",
+     "אדון סרטן, אפשר לקבל את המפתח, בבקשה?"
+    ],
+    [
+     34.75,
+     38.16,
+     "Noam",
+     "Hello? Is anybody home?",
+     "שלום? יש מישהו בבית?"
+    ],
+    [
+     38.29,
+     39.96,
+     "Eitan",
+     "Please say no.",
+     "בבקשה תגידו שלא."
+    ],
+    [
+     47.08,
+     48.93,
+     "Maya",
+     "Come on! Up to the top!",
+     "קדימה! למעלה עד הסוף!"
+    ],
+    [
+     51.8,
+     53.4,
+     "Eitan",
+     "So many stairs!",
+     "כל כך הרבה מדרגות!"
+    ],
+    [
+     57.42,
+     59.42,
+     "Eitan",
+     "My legs are spaghetti.",
+     "הרגליים שלי ספגטי."
+    ],
+    [
+     59.47,
+     62.02,
+     "Maya",
+     "Shh! What is that sound?",
+     "ששש! מה הצליל הזה?"
+    ],
+    [
+     65.65,
+     67.64,
+     "Maya",
+     "It is inside the chest!",
+     "זה בתוך התיבה!"
+    ],
+    [
+     68.18,
+     69.78,
+     "Noam",
+     "Let's open it!",
+     "בואו נפתח אותה!"
+    ]
+   ],
+   "prep": {
+    "he": "מתחת לאבן מחכה להם מישהו קטן. אחר כך הם עולים עד ראש המגדלור, ושם שומעים משהו. הקשיבו: מאיפה בא הצליל?",
+    "say": "prep3.mp3",
+    "words": [
+     {
+      "en": "crab",
+      "he": "סרטן",
+      "pic": "word30.jpg",
+      "say": "word30.mp3"
+     },
+     {
+      "en": "stairs",
+      "he": "מדרגות",
+      "pic": "word31.jpg",
+      "say": "word31.mp3"
+     },
+     {
+      "en": "chest",
+      "he": "תיבה",
+      "pic": "word32.jpg",
+      "say": "word32.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "sound",
+   "en": "Where is the sound coming from?",
+   "he": "מאיפה מגיע הצליל?",
+   "say": "say_sound.mp3",
+   "options": [
+    {
+     "en": "Under the table",
+     "he": "מתחת לשולחן"
+    },
+    {
+     "en": "Inside the chest",
+     "he": "בתוך התיבה"
+    },
+    {
+     "en": "Behind the door",
+     "he": "מאחורי הדלת"
+    }
+   ],
+   "right": 1,
+   "answer": "Yes! It is coming from inside the chest.",
+   "yes": "yes_sound.mp3"
+  },
+  {
+   "type": "video",
+   "id": "part4",
+   "video": "part4.mp4",
+   "sec": 45.96,
+   "cues": [
+    [
+     6.32,
+     9.59,
+     "Robo",
+     "Hello, humans! I am Robo.",
+     "שלום, בני אדם! אני רובו."
+    ],
+    [
+     9.92,
+     12.02,
+     "Eitan",
+     "The box can talk!",
+     "הקופסה מדברת!"
+    ],
+    [
+     14.88,
+     19.05,
+     "Robo",
+     "I am not a box. I am a robot!",
+     "אני לא קופסה. אני רובוט!"
+    ],
+    [
+     21.58,
+     24.03,
+     "Noam",
+     "Robo, was it your light?",
+     "רובו, זה היה האור שלך?"
+    ],
+    [
+     24.54,
+     29.57,
+     "Robo",
+     "Yes. I waited for you. Fifty years.",
+     "כן. חיכיתי לכם. חמישים שנה."
+    ],
+    [
+     31.55,
+     33.7,
+     "Robo",
+     "This is for you, Maya.",
+     "זה בשבילך, מאיה."
+    ],
+    [
+     34.14,
+     35.74,
+     "Maya",
+     "Thank you, Robo!",
+     "תודה, רובו!"
+    ],
+    [
+     36.0,
+     37.6,
+     "Maya",
+     "But it is empty!",
+     "אבל היא ריקה!"
+    ],
+    [
+     37.86,
+     42.24,
+     "Robo",
+     "It is not empty. The map is sleeping.",
+     "היא לא ריקה. המפה נרדמה."
+    ]
+   ],
+   "prep": {
+    "he": "משהו יוצא מהתיבה, והוא מדבר! הקשיבו: כמה שנים הוא חיכה?",
+    "say": "prep4.mp3",
+    "words": [
+     {
+      "en": "box",
+      "he": "קופסה",
+      "pic": "word40.jpg",
+      "say": "word40.mp3"
+     },
+     {
+      "en": "fifty",
+      "he": "חמישים",
+      "pic": "word41.jpg",
+      "say": "word41.mp3"
+     },
+     {
+      "en": "empty",
+      "he": "ריקה",
+      "pic": "word42.jpg",
+      "say": "word42.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "choice",
+   "id": "map",
+   "en": "You choose! How do we wake the map?",
+   "he": "אתם בוחרים! איך מעירים את המפה?",
+   "say": "say_map.mp3",
+   "options": [
+    {
+     "en": "Put it in water",
+     "he": "לשים אותה במים",
+     "say": "yes_map_0.mp3",
+     "video": "map_a.mp4",
+     "sec": 6.71,
+     "cues": [
+      [
+       0,
+       1.12,
+       "Eitan",
+       "Let's put it in water!",
+       "בואו נשים אותה במים!"
+      ],
+      [
+       1.16,
+       4.16,
+       "Robo",
+       "No! Paper and water make soup!",
+       "לא! נייר ומים עושים מרק!"
+      ]
+     ]
+    },
+    {
+     "en": "Use the lamp",
+     "he": "להשתמש במנורה",
+     "say": "yes_map_1.mp3",
+     "video": "map_b.mp4",
+     "sec": 7.08,
+     "cues": [
+      [
+       0,
+       1.02,
+       "Noam",
+       "Let's use the lamp!",
+       "בואו נשתמש במנורה!"
+      ],
+      [
+       1.06,
+       4.75,
+       "Robo",
+       "Good idea! But be careful, it is hot.",
+       "רעיון טוב! אבל בזהירות, היא חמה."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "part5",
+   "video": "part5.mp4",
+   "sec": 20.42,
+   "cues": [
+    [
+     0,
+     2.41,
+     "Maya",
+     "Look! A little moon!",
+     "תראו! ירח קטן!"
+    ],
+    [
+     2.8,
+     4.81,
+     "Noam",
+     "The map needs the moon!",
+     "המפה צריכה את הירח!"
+    ],
+    [
+     12.46,
+     14.68,
+     "Noam",
+     "Wow! The map is glowing!",
+     "וואו! המפה זוהרת!"
+    ],
+    [
+     14.72,
+     16.57,
+     "Maya",
+     "It is an island!",
+     "זה אי!"
+    ]
+   ],
+   "prep": {
+    "he": "הילדים מנסים להעיר את המפה הרדומה. הקשיבו: מה המפה צריכה?",
+    "say": "prep5.mp3",
+    "words": [
+     {
+      "en": "moon",
+      "he": "ירח",
+      "pic": "word50.jpg",
+      "say": "word50.mp3"
+     },
+     {
+      "en": "needs",
+      "he": "צריכה",
+      "pic": "word51.jpg",
+      "say": "word51.mp3"
+     },
+     {
+      "en": "island",
+      "he": "אי",
+      "pic": "word52.jpg",
+      "say": "word52.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "question",
+   "id": "glow",
+   "en": "What does \"glowing\" mean?",
+   "he": "מה פירוש המילה \"glowing\"?",
+   "say": "say_glow.mp3",
+   "options": [
+    {
+     "en": "It is wet.",
+     "he": "היא רטובה."
+    },
+    {
+     "en": "It is cold.",
+     "he": "היא קרה."
+    },
+    {
+     "en": "It gives light.",
+     "he": "היא מפיצה אור."
+    }
+   ],
+   "right": 2,
+   "answer": "Yes! It gives light.",
+   "yes": "yes_glow.mp3"
+  },
+  {
+   "type": "video",
+   "id": "part6",
+   "video": "part6.mp4",
+   "sec": 48.0,
+   "cues": [
+    [
+     3.16,
+     5.61,
+     "Maya",
+     "Robo, where is this island?",
+     "רובו, איפה האי הזה?"
+    ],
+    [
+     5.86,
+     10.09,
+     "Robo",
+     "I know every map. This island is on no map!",
+     "אני מכיר כל מפה. האי הזה לא נמצא באף מפה!"
+    ],
+    [
+     11.02,
+     12.62,
+     "Eitan",
+     "So... it is not real?",
+     "אז... הוא לא אמיתי?"
+    ],
+    [
+     13.78,
+     15.38,
+     "Robo",
+     "I do not know.",
+     "אני לא יודע."
+    ],
+    [
+     18.45,
+     20.9,
+     "Noam",
+     "It is real! Look!",
+     "הוא אמיתי! תראו!"
+    ],
+    [
+     21.15,
+     25.65,
+     "Maya",
+     "The same light! One, two, three!",
+     "אותו אור! אחת, שתיים, שלוש!"
+    ],
+    [
+     32.81,
+     35.31,
+     "Eitan",
+     "The island is calling us.",
+     "האי קורא לנו."
+    ],
+    [
+     44.04,
+     47.35,
+     "Noam",
+     "Tomorrow morning, we go to the island!",
+     "מחר בבוקר נצא אל האי!"
+    ]
+   ],
+   "prep": {
+    "he": "עכשיו רואים על המפה אי. אבל איפה הוא? הקשיבו: האם האי אמיתי?",
+    "say": "prep6.mp3",
+    "words": [
+     {
+      "en": "real",
+      "he": "אמיתי",
+      "pic": "word60.jpg",
+      "say": "word60.mp3"
+     },
+     {
+      "en": "same",
+      "he": "אותו דבר",
+      "pic": "word61.jpg",
+      "say": "word61.mp3"
+     },
+     {
+      "en": "tomorrow",
+      "he": "מחר",
+      "pic": "word62.jpg",
+      "say": "word62.mp3"
+     }
+    ]
+   }
+  },
+  {
+   "type": "choice",
+   "id": "bag",
+   "en": "You choose! What should they bring?",
+   "he": "אתם בוחרים! מה כדאי להם להביא?",
+   "say": "say_bag.mp3",
+   "options": [
+    {
+     "en": "A rope",
+     "he": "חבל",
+     "say": "yes_bag_0.mp3",
+     "video": "bag_a.mp4",
+     "sec": 7.67,
+     "cues": [
+      [
+       1.86,
+       3.46,
+       "Noam",
+       "I bring the rope!",
+       "אני מביא את החבל!"
+      ]
+     ]
+    },
+    {
+     "en": "A flashlight",
+     "he": "פנס",
+     "say": "yes_bag_1.mp3",
+     "video": "bag_b.mp4",
+     "sec": 7.67,
+     "cues": [
+      [
+       1.59,
+       3.26,
+       "Maya",
+       "I bring the flashlight!",
+       "אני מביאה את הפנס!"
+      ]
+     ]
+    },
+    {
+     "en": "Sandwiches",
+     "he": "כריכים",
+     "say": "yes_bag_2.mp3",
+     "video": "bag_c.mp4",
+     "sec": 5.88,
+     "cues": [
+      [
+       0.26,
+       2.95,
+       "Eitan",
+       "And I bring the sandwiches!",
+       "ואני מביא את הכריכים!"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "type": "video",
+   "id": "part7",
+   "video": "part7.mp4",
+   "sec": 10.46,
+   "cues": []
+  }
+ ]
+}
